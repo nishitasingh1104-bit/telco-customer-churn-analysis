@@ -98,3 +98,18 @@ The analysis revealed the following findings:
 6. **Senior Citizens:** Senior citizens had a higher churn rate (41.68%) compared with non-senior citizens (23.61%).
 
 These findings highlight customer segments that may require greater attention from the business to improve retention.
+
+## 9. Power BI Dashboard
+
+An interactive Power BI dashboard was developed to present customer churn patterns and key business metrics.
+
+### Dashboard Features
+
+- KPI cards displaying total customers, churned customers, retained customers, and churn rate.
+- Customer churn analysis by contract type.
+- Churn analysis by customer tenure groups.
+- Churn comparison across payment methods.
+- Churn analysis by internet service type.
+- Interactive slicers for Contract, Payment Method, and Internet Service.
+
+The dashboard helps users explore customer churn patterns and identify high-risk customer segments.
