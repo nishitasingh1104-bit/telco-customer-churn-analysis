@@ -35,3 +35,12 @@ The project uses the Telco Customer Churn dataset, which contains customer infor
 - **Account Information:** Contract, Payment Method, Paperless Billing
 - **Financial Information:** Monthly Charges, Total Charges
 - **Customer Tenure:** Number of months with the company
+
+## 4. Tools and Technologies
+
+The following tools and technologies were used to perform the analysis:
+
+- **MySQL:** Data exploration, data validation, aggregation, and customer churn analysis.
+- **Power BI Desktop:** Interactive dashboard development and data visualization.
+- **Power Query:** Data cleaning and transformation.
+- **DAX:** Creating calculated measures and key performance indicators (KPIs).
