@@ -85,3 +85,16 @@ The following KPIs were created using DAX in Power BI:
 | Overall Churn Rate | 26.54% |
 
 These KPIs provide an overview of customer retention and churn performance.
+
+## 8. Key Business Insights
+
+The analysis revealed the following findings:
+
+1. **Overall Churn:** 26.54% of customers discontinued their services.
+2. **Contract Type:** Month-to-month customers had the highest churn rate at 42.71%.
+3. **Payment Method:** Customers using electronic checks had a churn rate of 45.29%.
+4. **Internet Service:** Fiber optic customers showed a churn rate of 41.89%.
+5. **Customer Tenure:** Customers with 0–12 months of tenure had the highest churn rate at 47.44%.
+6. **Senior Citizens:** Senior citizens had a higher churn rate (41.68%) compared with non-senior citizens (23.61%).
+
+These findings highlight customer segments that may require greater attention from the business to improve retention.
