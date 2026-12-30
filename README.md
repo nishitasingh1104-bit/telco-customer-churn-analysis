@@ -57,3 +57,18 @@ The following steps were carried out:
 4. Handled missing values in the TotalCharges column by replacing them with 0.
 5. Checked customer records to ensure data consistency.
 6. Prepared the cleaned dataset for analysis and visualization.
+
+## 6. SQL Analysis
+
+MySQL was used to explore the dataset, validate data quality, and analyse customer churn patterns.
+
+The analysis included:
+
+1. **Data Exploration:** Examined table structure, columns, and customer records.
+2. **Data Validation:** Checked total records, unique customer IDs, duplicate records, and missing values.
+3. **Customer Churn Analysis:** Calculated total customers, churned customers, retained customers, and overall churn rate.
+4. **Contract Analysis:** Compared churn rates across month-to-month, one-year, and two-year contracts.
+5. **Payment Method Analysis:** Analysed churn across different payment methods.
+6. **Internet Service Analysis:** Compared churn among DSL, fiber optic, and customers without internet service.
+7. **Tenure Analysis:** Examined how customer tenure relates to churn.
+8. **Customer Segmentation:** Identified customer groups with higher churn rates.
