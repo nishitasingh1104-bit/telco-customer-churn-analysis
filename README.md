@@ -44,3 +44,16 @@ The following tools and technologies were used to perform the analysis:
 - **Power BI Desktop:** Interactive dashboard development and data visualization.
 - **Power Query:** Data cleaning and transformation.
 - **DAX:** Creating calculated measures and key performance indicators (KPIs).
+
+## 5. Data Cleaning and Preparation
+
+Data cleaning and preparation were performed using Power Query in Power BI.
+
+The following steps were carried out:
+
+1. Imported the Telco Customer Churn dataset into Power BI.
+2. Checked column names and data types.
+3. Reviewed missing and blank values.
+4. Handled missing values in the TotalCharges column by replacing them with 0.
+5. Checked customer records to ensure data consistency.
+6. Prepared the cleaned dataset for analysis and visualization.
