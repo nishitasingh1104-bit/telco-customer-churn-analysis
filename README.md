@@ -72,3 +72,16 @@ The analysis included:
 6. **Internet Service Analysis:** Compared churn among DSL, fiber optic, and customers without internet service.
 7. **Tenure Analysis:** Examined how customer tenure relates to churn.
 8. **Customer Segmentation:** Identified customer groups with higher churn rates.
+
+## 7. Key Performance Indicators (KPIs)
+
+The following KPIs were created using DAX in Power BI:
+
+| KPI | Value |
+|---|---:|
+| Total Customers | 7,043 |
+| Churned Customers | 1,869 |
+| Retained Customers | 5,174 |
+| Overall Churn Rate | 26.54% |
+
+These KPIs provide an overview of customer retention and churn performance.
