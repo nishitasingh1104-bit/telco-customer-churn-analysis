@@ -1,2 +1,37 @@
-# telco-customer-churn-analysis
-Customer Churn Analysis using SQL and Power BI
+# Telco Customer Churn Analysis
+
+**Customer Churn Analysis using SQL and Power BI**
+
+## 1. Project Objective
+
+The objective of this project is to analyse customer churn in a telecommunications company using SQL and Power BI. The analysis focuses on identifying customer behaviour, understanding factors associated with customer churn, and presenting actionable business insights through an interactive dashboard.
+
+## 2. Business Problem
+
+Customer churn is a major challenge for telecommunication companies because losing existing customers can affect revenue and business growth.
+
+This project aims to understand:
+
+1. How many customers are leaving the company?
+2. Which contract types have higher churn rates?
+3. Does the payment method influence customer churn?
+4. Which internet service categories experience higher churn?
+5. How does customer tenure relate to churn?
+6. Which customer segments require greater attention?
+
+## 3. Dataset Description
+
+The project uses the Telco Customer Churn dataset, which contains customer information from a telecommunications company.
+
+- **Total Records:** 7,043 customers
+- **Total Customers Churned:** 1,869
+- **Total Customers Retained:** 5,174
+- **Target Variable:** Churn (Yes/No)
+
+### Key Dataset Attributes
+
+- **Customer Demographics:** Gender, Senior Citizen, Partner, Dependents
+- **Services:** Phone Service, Internet Service, Online Security, Online Backup, Streaming Services
+- **Account Information:** Contract, Payment Method, Paperless Billing
+- **Financial Information:** Monthly Charges, Total Charges
+- **Customer Tenure:** Number of months with the company
