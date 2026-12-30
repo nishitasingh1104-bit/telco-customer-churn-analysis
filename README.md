@@ -113,3 +113,15 @@ An interactive Power BI dashboard was developed to present customer churn patter
 - Interactive slicers for Contract, Payment Method, and Internet Service.
 
 The dashboard helps users explore customer churn patterns and identify high-risk customer segments.
+
+## 10. Conclusion
+
+This project provided an opportunity to analyse customer churn using SQL and Power BI.
+
+Through data exploration, validation, analysis, and visualization, important factors associated with customer churn were identified.
+
+The findings show that customers with month-to-month contracts, electronic check payments, fiber optic internet service, and shorter tenure have higher churn rates.
+
+The project demonstrates practical skills in SQL querying, data cleaning, data analysis, DAX, and interactive dashboard development.
+
+It also highlights how data analytics can support business understanding and customer retention strategies.
