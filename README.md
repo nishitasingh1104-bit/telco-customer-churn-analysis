@@ -125,3 +125,7 @@ The findings show that customers with month-to-month contracts, electronic check
 The project demonstrates practical skills in SQL querying, data cleaning, data analysis, DAX, and interactive dashboard development.
 
 It also highlights how data analytics can support business understanding and customer retention strategies.
+
+## Power BI Dashboard Preview
+
+![Customer Churn Dashboard](Customer_Churn_Dashboard.png)
